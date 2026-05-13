@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>1987 Philippine Constitution — AI Chatbot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="chat-container">
+
+    <!-- Header -->
+    <div class="chat-header">
+      <div class="header-icon">🏛️</div>
+      <div class="header-text">
+        <h1>1987 Philippine Constitution</h1>
+        <p><span class="status-dot"></span>AI Assistant · Powered by Gemini</p>
+      </div>
+    </div>
+
+    <!-- Messages -->
+    <div id="messages">
+      <div class="message bot">
+        <div class="bubble">
+          Mabuhay! 👋 I am <strong>Konsti</strong>, your AI guide to the <strong>1987 Philippine Constitution</strong>.
+          Ask me anything — the Bill of Rights, branches of government, citizenship, suffrage, impeachment, and more!
+        </div>
+        <span class="timestamp">Now</span>
+      </div>
+    </div>
+
+    <!-- Quick suggestion chips -->
+    <div class="suggestions" id="suggestions">
+      <button class="chip" onclick="quickAsk('What is the Preamble of the 1987 Philippine Constitution?')">Preamble</button>
+      <button class="chip" onclick="quickAsk('What are the rights under Article III - Bill of Rights?')">Bill of Rights</button>
+      <button class="chip" onclick="quickAsk('What are the three branches of government in the Philippines?')">3 Branches of Gov\'t</button>
+      <button class="chip" onclick="quickAsk('What are the qualifications to become President of the Philippines?')">President Qualifications</button>
+      <button class="chip" onclick="quickAsk('What does the Constitution say about citizenship?')">Citizenship</button>
+      <button class="chip" onclick="quickAsk('How does impeachment work in the Philippines?')">Impeachment</button>
+    </div>
+
+    <!-- Input area -->
+    <div class="input-area">
+      <textarea
+        id="user-input"
+        placeholder="Ask about the 1987 Philippine Constitution..."
+        rows="1"
+        aria-label="Your question"
+      ></textarea>
+      <button id="send-btn" onclick="sendMessage()" title="Send message" aria-label="Send">
+        ➤
+      </button>
+    </div>
+
+    <!-- Footer -->
+    <p class="footer-note">Answers are based on the 1987 Constitution text. Always verify with official sources.</p>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
